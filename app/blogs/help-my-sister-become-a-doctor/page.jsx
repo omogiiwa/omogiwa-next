@@ -18,14 +18,30 @@ const meetingUrl = "mailto:hello@omogiwa.com?subject=Arrange%20a%20conversation%
 
 export const metadata = {
   title: "Help Lola Continue Her Journey to Becoming a Doctor",
-  description: "Help Omolola, a third-year medical student at Gregory University Uturu, raise ₦968,100 towards the 60% tuition payment of ₦2,168,100 due January 6, 2027. Her full session fees are ₦3,613,500.",
+  description: "Help Omolola (Lola), a third-year medical student at Gregory University Uturu, raise the remaining ₦968,100 towards her first tuition payment of ₦2,168,100, due January 6, 2027. Read her story, review the available documents, donate or share the appeal.",
   alternates: { canonical: "https://omogiwa.com/blogs/help-my-sister-become-a-doctor" },
   openGraph: {
     title: "Help Lola Continue Her Journey to Becoming a Doctor",
-    description: "A brother's appeal to help his sister meet the first 60% payment of her medical-school fees by January 6, 2027.",
+    description: "A brother's appeal to help his sister, Lola, continue medical school. ₦1,200,000 has been raised; ₦968,100 remains towards the first tuition payment due January 6, 2027.",
     url: "https://omogiwa.com/blogs/help-my-sister-become-a-doctor",
     siteName: "OmoGiwa.",
     type: "article",
+    images: [
+      {
+        url: "https://omogiwa.com/blogs/help-my-sister-become-a-doctor/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "A photo collage of Lola, the medical student this fundraiser supports",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Help Lola Continue Her Journey to Becoming a Doctor",
+    description: "Help raise the remaining ₦968,100 towards Lola's first medical-school tuition payment of ₦2,168,100, due January 6, 2027. Read her story and see how to help.",
+    images: [
+      "https://omogiwa.com/blogs/help-my-sister-become-a-doctor/opengraph-image",
+    ],
   },
 };
 
