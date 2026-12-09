@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>OPay Transaction Receipt</title>
+<title>OPay Payment Preview — DEMO</title>
 <style>
 :root{--bg:#1b1b1b;--card:#2b2b2b;--green:#5ecba1;--grey:#a3a3a3;--white:#f2f2f2;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme: dark){:root{--bg:#1b1b1b}}
@@ -24,6 +24,7 @@ body{display:flex;justify-content:center;font-family:"Helvetica Neue",Roboto,Ari
 .logo{left:9%;top:7.6%;display:flex;align-items:center;color:#8d8d8d;font-weight:700;font-size:7.2cqw;letter-spacing:-.02em}
 .logo i{display:inline-block;width:5.3cqw;height:5.3cqw;border:1.25cqw solid #8d8d8d;border-radius:50%;margin-right:1.2cqw;box-sizing:border-box;border-right-color:#8d8d8d}
 .foot{position:absolute;left:9.06%;width:80%;top:82.7%;margin:0;color:#d6d6d6;font-size:2.9cqw;line-height:3.6cqw;z-index:2;opacity:.92}
+.demo{position:absolute;left:0;right:0;top:13.4%;text-align:center;color:#ffcc66;font-size:2.5cqw;font-weight:700;letter-spacing:.08em;z-index:2}
 </style>
 </head>
 <body>
@@ -33,37 +34,35 @@ body{display:flex;justify-content:center;font-family:"Helvetica Neue",Roboto,Ari
   </div>
 
   <div class="t logo"><i></i>Pay</div>
-  <p class="t r" style="top:7.8%;font-size:3.4cqw">Transaction Receipt</p>
+  <p class="t r" style="top:7.8%;font-size:3.4cqw">Payment Preview</p>
+  <p class="demo">DEMO ONLY · NOT A BANK RECEIPT</p>
 
-  <p class="t c" style="top:19%;color:var(--green);font-size:6.9cqw;font-weight:600">₦1,200.00</p>
-  <p class="t c" style="top:26.1%;color:var(--white);font-size:3.9cqw">Successful</p>
-  <p class="t c" style="top:32.3%;color:var(--grey);font-size:2.7cqw">Oct 26th, 2026 9:54:25</p>
+  <p class="t c" style="top:21%;color:var(--green);font-size:6.9cqw;font-weight:600">₦9,000.00</p>
+  <p class="t c" style="top:28.1%;color:var(--white);font-size:3.9cqw">Demo — Not a real transaction</p>
+  <p class="t c" style="top:34.3%;color:var(--grey);font-size:2.7cqw">Dec 9th, 2026 9:21:00 PM (WAT)</p>
 
-  <div class="dash" style="top:40.4%"></div>
+  <div class="dash" style="top:42.4%"></div>
 
-  <p class="t l" style="top:45.8%">Recipient Details</p>
-  <p class="t r" style="top:45.8%;font-weight:500">HABIBU MUHAMMAD</p>
-  <p class="t r" style="top:49.8%">United Bank for Africa | 2320293636</p>
+  <p class="t l" style="top:47.8%">Recipient Details</p>
+  <p class="t r" style="top:47.8%;font-weight:500">AKERELE TEMIDIRE OPEYEMI</p>
+  <p class="t r" style="top:51.8%">First Bank of Nigeria | 3241512688</p>
 
-  <p class="t l" style="top:56.4%">Sender Details</p>
-  <p class="t r" style="top:56.4%;font-weight:500">OMOGBOLAHAN GIWA</p>
-  <p class="t r" style="top:60.4%">OPay | 704****806</p>
+  <p class="t l" style="top:59%">Payment Details</p>
+  <p class="t r" style="top:59%;font-weight:500">Illustrative amount</p>
+  <p class="t r" style="top:63%">₦9,000.00</p>
 
-  <p class="t l" style="top:67%">Transaction No.</p>
-  <p class="t r" style="top:67%">261014020100286859186674</p>
+  <p class="t l" style="top:70%">Reference</p>
+  <p class="t r" style="top:70%">DEMO ONLY — NOT VALID</p>
 
-  <p class="t l" style="top:73.6%">Session ID</p>
-  <p class="t r" style="top:73.6%">100004261014105059174232117155</p>
+  <div class="dash" style="top:77%"></div>
 
-  <div class="dash" style="top:79%"></div>
-
-  <p class="foot">Enjoy a better life with OPay. Get free transfers, withdrawals, bill payments, instant loans, and good annual interest On your savings. OPay is licensed by the Central Bank of Nigeria and insured by the NDIC.</p>
+  <p class="foot">DEMO PREVIEW ONLY. This page is a visual mock-up for website testing. It does not confirm a transfer, payment, or bank transaction. No funds have been verified as sent or received.</p>
 </div>
 <script>
 (function(){
   var w=document.getElementById('wm'),h='';
   for(var r=0;r<9;r++){for(var c=0;c<5;c++){
-    h+='<span style="left:'+(c*24+(r%2?12:0))+'%;top:'+(r*12)+'%">OPay</span>';
+    h+='<span style="left:'+(c*24+(r%2?12:0))+'%;top:'+(r*12)+'%">DEMO</span>';
   }}
   w.innerHTML=h;
 })();
