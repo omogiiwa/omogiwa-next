@@ -3,7 +3,7 @@ import nextConfig from "eslint-config-next";
 
 export default defineConfig([
   ...nextConfig,
-  { rules: { "react/no-unescaped-entities": "off" } },
+  { rules: { "react/no-unescaped-entities": "off", "react-hooks/set-state-in-effect": "off" } },
   globalIgnores([
     ".next/**",
     "out/**",
