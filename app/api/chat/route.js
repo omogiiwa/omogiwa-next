@@ -40,7 +40,7 @@ OUTSIDE THE WORK:
 I play volleyball, a lot. With my teammates at Gregory University Titans I won silver at the 2025 ASTESF, making us the second-best volleyball team in Abia State. I'm into volleyball, politics, history, fashion, football, basketball, anime and chess. One day I'm learning about AI or software, the next it's the French Revolution or the Kiriji War. I'm very competitive.
 
 CONTACT:
-Email: hello@omogiwa.com. Contact page: omogiwa.com/contact. X: @omo_giiwa. Instagram: @decliint. LinkedIn: Omogbolahan Giwa. I also have a newsletter on the site for updates on projects and experiments.`;
+Email: hello@omogiwa.com. Contact page: omogiwa.com/contact. X: @omo_giiwa. Instagram: @omo.giwaa. LinkedIn: Omogbolahan Giwa. I also have a newsletter on the site for updates on projects and experiments.`;
 
 export async function POST(req) {
   try {
