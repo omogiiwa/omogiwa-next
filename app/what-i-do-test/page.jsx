@@ -1,7 +1,5 @@
 "use client";
 
-export const metadata = { robots: { index: false, follow: false } };
-
 import { useState } from "react";
 
 const services = [
