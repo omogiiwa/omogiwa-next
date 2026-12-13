@@ -113,7 +113,7 @@ export default function SvgToPngPage() {
     // Remove active content and event handlers from all imported SVG nodes.
     parsed.querySelectorAll("script, foreignObject, iframe, object, embed, audio, video, animate, animateTransform, animateMotion, set, link").forEach((element) => element.remove());
     parsed.querySelectorAll("style").forEach((element) => {
-      if (/@import|url\\s*\\(\\s*['"]?\\s*(?:https?:|\\/\\/|data:|javascript:)/i.test(element.textContent || "")) element.remove();
+      if (/@import|url\s*\(\s*['"]?\s*(?:https?:|\/\/|data:|javascript:)/i.test(element.textContent || "")) element.remove();
     });
     [svg, ...Array.from(svg.querySelectorAll("*"))].forEach((element) => {
       Array.from(element.attributes).forEach((attribute) => {
