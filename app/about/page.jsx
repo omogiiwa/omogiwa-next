@@ -114,7 +114,7 @@ export default function AboutPage() {
             technology, and problem-solving.
           </p>
           <p>
-            I hold a bachelor's degree in Human Anatomy from
+            I studied Human Anatomy at
             Gregory University Uturu, and I am a self-taught
             software engineer. My path into design grew from
             a natural interest in visual communication into

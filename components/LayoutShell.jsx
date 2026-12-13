@@ -8,12 +8,13 @@ import Footer from "./footer";
 export default function LayoutShell({ children }) {
   const pathname = usePathname();
   const isSecondExpression = pathname.startsWith("/second-expression");
+  const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
 
   return (
     <>
-      {!isSecondExpression && <Navbar />}
+      {!isSecondExpression && !isAdmin && <Navbar />}
       {children}
-      {!isSecondExpression && <Footer />}
+      {!isSecondExpression && !isAdmin && <Footer />}
     </>
   );
 }

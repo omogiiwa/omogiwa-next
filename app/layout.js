@@ -1,7 +1,6 @@
 import { Outfit } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/Navbar";
-import Footer from "../components/footer";
+import LayoutShell from "../components/LayoutShell";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -10,12 +9,6 @@ const outfit = Outfit({
 
 export const metadata = {
   metadataBase: new URL("https://omogiwa.com"),
-
-  alternates: {
-
-    canonical: "/",
-
-  },
 
   title: {
     default: "Omogbolahan Giwa | Multidisciplinary Designer & Software Engineer",
@@ -88,12 +81,8 @@ twitter: {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={outfit.variable}>
-        <Navbar />
-
-        {children}
-
-        <Footer />
+      <body id="top" className={outfit.variable}>
+        <LayoutShell>{children}</LayoutShell>
       </body>
     </html>
   );

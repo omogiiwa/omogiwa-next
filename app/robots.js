@@ -1,9 +1,1 @@
-export default function robots() {
-  return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-    },
-    sitemap: "https://omogiwa.com/sitemap.xml",
-  };
-}
+export default function robots(){return {rules:[{userAgent:"*",allow:"/",disallow:["/admin","/admin/","/what-i-do-test","/logo-preview","/about-test"]}],sitemap:"https://omogiwa.com/sitemap.xml"};}
