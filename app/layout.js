@@ -21,8 +21,7 @@ export const metadata = {
   authors: [
     {
       name: "Omogbolahan Giwa",
-      url: "https://omogiwa.com",
-    },
+      },
   ],
 
   creator: "Omogbolahan Giwa",
