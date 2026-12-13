@@ -23,7 +23,7 @@ export const metadata = {
   openGraph: {
     title: "About — Omogbolahan Giwa",
     description:
-      "A multidisciplinary designer, software engineer, scientist and creative exploring the intersection of art, design and technology.",
+      "A multidisciplinary designer and software engineer exploring the intersection of art, design, technology and human potential.",
     url: "https://omogiwa.com/about",
     siteName: "Omogbolahan Giwa",
     type: "profile",
