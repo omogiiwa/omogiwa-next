@@ -1,0 +1,3 @@
+"use client";
+import {useEffect} from "react";
+export default function Error({error,reset}){useEffect(()=>{console.error("Application route error:",error);},[error]);return <main style={{minHeight:"60vh",display:"grid",placeContent:"center",textAlign:"center",padding:"4rem 1.25rem"}}><p>OOPS / SOMETHING WENT WRONG</p><h1>This page couldn't load.</h1><p>Please try again. If the problem continues, return home and try later.</p><button type="button" onClick={()=>reset()}>Try again</button></main>;}

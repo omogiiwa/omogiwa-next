@@ -1,0 +1,3 @@
+import Link from "next/link";
+export const metadata={title:"Page not found | OmoGiwa.",robots:{index:false,follow:true}};
+export default function NotFound(){return <main style={{minHeight:"60vh",display:"grid",placeContent:"center",textAlign:"center",padding:"4rem 1.25rem"}}><p>404 / NOT FOUND</p><h1>This page doesn't exist.</h1><p>The link may be old, or the page may have moved.</p><Link href="/">Return home</Link></main>;}
