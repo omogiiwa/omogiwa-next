@@ -1270,10 +1270,25 @@ const previousStep = () => {
                   id="hire-files"
                   type="file"
                   multiple
-                  accept=".pdf,.png,.jpg,.jpeg,.webp,.svg,.zip,.doc,.docx,.ppt,.pptx"
-                  onChange={(event) =>
-                    setFiles(Array.from(event.target.files || []))
-                  }
+                  accept=".pdf,.png,.jpg,.jpeg,.webp,application/pdf,image/png,image/jpeg,image/webp"
+                  onChange={(event) => {
+                    const selected = Array.from(event.target.files || []);
+                    const allowed = ["application/pdf", "image/png", "image/jpeg", "image/webp"];
+                    if (selected.length > 5) {
+                      setError("You can upload up to five files.");
+                      setFiles([]);
+                    } else if (selected.some((file) => !allowed.includes(file.type))) {
+                      setError("Use PDF, JPG, PNG or WebP files only.");
+                      setFiles([]);
+                    } else if (selected.some((file) => file.size > 10 * 1024 * 1024)) {
+                      setError("Each file must be 10 MB or smaller.");
+                      setFiles([]);
+                    } else {
+                      setError("");
+                      setFiles(selected);
+                    }
+                    event.target.value = "";
+                  }}
                 />
 
                 <label htmlFor="hire-files">
