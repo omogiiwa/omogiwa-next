@@ -71,7 +71,7 @@ export const omogiwaKnowledge = {
 
   contact: {
     email: "official@omogiwa.com",
-    instagram: "@decliint",
+    instagram: "@omo.giwaa",
     x: "@omo_giiwa",
     linkedin:
       "https://www.linkedin.com/in/omogbolahan-giwa-a9b25a345?trk=contact-info"
