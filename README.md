@@ -7,7 +7,7 @@ Personal portfolio and creative technology website for Omogbolahan Giwa. Built w
 1. Install Node.js (use the version supported by the deployed Next.js release).
 2. Copy `.env.example` to `.env.local`.
 3. Add the required environment values.
-4. Install dependencies with `npm install`.
+4. Install the exact locked dependencies with `npm ci`.
 5. Start the development server with `npm run dev`.
 
 Production build: `npm run build`  
