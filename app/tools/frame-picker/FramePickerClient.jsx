@@ -250,6 +250,10 @@ export default function FramePickerClient() {
       setError("That file is not a video. Choose an MP4, MOV or WebM file.");
       return;
     }
+    if (file.size > 250 * 1024 * 1024) {
+      setError("This video is larger than the 250 MB limit. Choose a smaller file.");
+      return;
+    }
 
     revokeFrameUrls([...new Set([...frames, ...selectedFrames])]);
 
@@ -286,6 +290,16 @@ export default function FramePickerClient() {
       return;
     }
 
+    if (video.duration > 20 * 60) {
+      setError("This tool supports videos up to 20 minutes long. Trim the video and try again.");
+      setVideoFile(null);
+      return;
+    }
+    if (video.videoWidth * video.videoHeight > 3840 * 2160) {
+      setError("This video exceeds the supported 4K frame size. Export it at 4K or lower and try again.");
+      setVideoFile(null);
+      return;
+    }
     setDuration(video.duration);
     setVideoSize({ width: video.videoWidth, height: video.videoHeight });
   }

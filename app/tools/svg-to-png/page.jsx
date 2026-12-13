@@ -110,6 +110,22 @@ export default function SvgToPngPage() {
       element.setAttribute("style", cleanedStyle);
     });
 
+    // Remove active content and event handlers from all imported SVG nodes.
+    parsed.querySelectorAll("script, foreignObject, iframe, object, embed, audio, video, animate, animateTransform, animateMotion, set").forEach((element) => element.remove());
+    [svg, ...Array.from(svg.querySelectorAll("*"))].forEach((element) => {
+      Array.from(element.attributes).forEach((attribute) => {
+        const name = attribute.name.toLowerCase();
+        const value = attribute.value.trim();
+        if (name.startsWith("on") || name === "srcdoc") { element.removeAttribute(attribute.name); return; }
+        if (name === "href" || name === "xlink:href") {
+          const internalReference = value.startsWith("#");
+          const embeddedImage = /^data:image\/(png|jpeg|gif|webp);base64,/i.test(value);
+          if (!internalReference && !embeddedImage) element.removeAttribute(attribute.name);
+        }
+        if (name === "style" && /@import|expression\s*\(|javascript\s*:|url\s*\(\s*['"]?\s*(https?:|\/\/|data:text|javascript:)/i.test(value)) element.removeAttribute(attribute.name);
+      });
+    });
+
     /*
      * Add IDs to editable vector elements.
      */
@@ -193,6 +209,10 @@ export default function SvgToPngPage() {
 
     if (!isSvg) {
       alert("Please select an SVG file.");
+      return;
+    }
+    if (selectedFile.size > 10 * 1024 * 1024) {
+      alert("Please choose an SVG file smaller than 10 MB.");
       return;
     }
 

@@ -44,8 +44,11 @@ Email: hello@omogiwa.com. Contact page: omogiwa.com/contact. X: @omo_giiwa. Inst
 
 export async function POST(req) {
   try {
-    const { message } = await req.json();
-
+    const body = await req.json();
+    const message = typeof body?.message === "string" ? body.message.trim() : "";
+    if (!message) return Response.json({ reply: "Send me a message first." }, { status: 400 });
+    if (message.length > 4000) return Response.json({ reply: "That message is too long. Please keep it under 4,000 characters." }, { status: 413 });
+    if (!process.env.GROQ_API_KEY) return Response.json({ reply: "Giwa AI is temporarily unavailable. Please try again later." }, { status: 503 });
     const response = await fetch(
       "https://api.groq.com/openai/v1/chat/completions",
       {
@@ -88,7 +91,7 @@ export async function POST(req) {
 
     return Response.json(
       {
-        reply: `DEBUG: ${String(err.message).slice(0, 300)}`,
+        reply: "Giwa AI is temporarily unavailable. Please try again later.",
       },
       { status: 200 }
     );
