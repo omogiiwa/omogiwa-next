@@ -35,7 +35,7 @@ export async function GET(request) {
 
     const { data, error } = await supabase.storage
       .from("hire-files")
-      .createSignedUrl(path, 60);
+      .createSignedUrl(path, 60, { download: true });
 
     if (error || !data?.signedUrl) {
       console.error("Hire attachment signing failed:", error);
