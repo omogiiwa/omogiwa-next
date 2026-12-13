@@ -33,7 +33,7 @@ export const metadata = {
     "biomimicry in design",
     "ergonomics and design",
     "multidisciplinary designer",
-    "anatomy graduate designer",
+    "human anatomy and design",
     "design and human biology",
   ],
 
