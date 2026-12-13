@@ -482,7 +482,7 @@ THE DESK HERO
             </div>
             <div className="about-hybrid-paragraphs">
               <p className="about-reveal"><span className="about-hybrid-drop">01</span> You can do a task and still miss what the work is supposed to achieve. I care about the thinking behind the execution: what needs to change, who it is for, and how we will know it works.</p>
-              <p className="about-reveal"><span className="about-hybrid-drop">02</span> I'm a multidisciplinary designer, software engineer, and human anatomist. I don't see branding, websites, graphics, and digital experiences as isolated pieces. I look at the whole picture: how it fits, how it works, and how people experience it.</p>
+              <p className="about-reveal"><span className="about-hybrid-drop">02</span> I'm a multidisciplinary designer and software engineer with an academic background in Human Anatomy. I don't see branding, websites, graphics, and digital experiences as isolated pieces. I look at the whole picture: how it fits, how it works, and how people experience it.</p>
               <p className="about-reveal"><span className="about-hybrid-drop">03</span> I'm naturally curious, attentive to detail, adaptive, and comfortable learning what a problem requires. I'll understand your vision, challenge weak ideas when needed, and help turn the strong ones into something genuinely remarkable.</p>
               <p className="about-reveal"><span className="about-hybrid-drop">04</span> Knowledge travels. An understanding of SEO can influence how a designer structures a campaign; design can make a strategy clearer; technology can turn a good idea into something people can actually use.</p>
             </div>

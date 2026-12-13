@@ -6,7 +6,7 @@
 
 Omogbolahan Giwa is a multidisciplinary designer and software engineer with a background in Human Anatomy.
 
-He studied Human Anatomy at Gregory University Uturu and earned a bachelor's degree (BSc).
+He studied Human Anatomy at Gregory University Uturu.
 
 OmoGiwa. represents his approach to combining design, software, experimentation, science, and creative problem-solving rather than being confined to a single discipline.
 
@@ -22,7 +22,7 @@ The OmoGiwa. website contains information about Omogbolahan Giwa, his work, crea
 
 [About](https://omogiwa.com/about)
 
-[Work](https://omogiwa.com/work)
+[Work](https://omogiwa.com/portfolio)
 
 [Tools](https://omogiwa.com/tools)
 
@@ -44,7 +44,7 @@ OmoGiwa.'s work spans digital design, interface design, visual experimentation, 
 
 The website itself is an ongoing demonstration of this multidisciplinary approach, combining custom visual design, interactive interfaces, motion, typography, and software.
 
-[Work](https://omogiwa.com/work)
+[Work](https://omogiwa.com/portfolio)
 
 ## Technology
 

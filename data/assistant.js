@@ -4,7 +4,7 @@ export const omogiwaKnowledge = {
     brand: "OmoGiwa.",
     title: "Multidisciplinary Designer & Software Engineer",
     background: "Human Anatomy",
-    education: "Bachelor's degree in Human Anatomy from Gregory University Uturu",
+    education: "Academic background in Human Anatomy at Gregory University Uturu",
     description:
       "Omogbolahan Giwa is a multidisciplinary designer and software engineer who works across design, technology, branding, and digital experiences."
   },
