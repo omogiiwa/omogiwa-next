@@ -93,7 +93,7 @@ export async function POST(req) {
       {
         reply: "Giwa AI is temporarily unavailable. Please try again later.",
       },
-      { status: 200 }
+      { status: 503 }
     );
   }
 }

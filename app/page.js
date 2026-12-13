@@ -27,9 +27,9 @@ const whatIDoServices = [
     title: "Web & Digital Design",
     intro: "Design digital experiences that look great, feel intuitive and help businesses turn attention into action.",
     items: [
-      { title: "Web Design", description: "Create websites that communicate your value clearly and make a strong first impression.", href: "/portfolio/web", link: "See examples →" },
-      { title: "UI/UX Design", description: "Make digital products easier and more enjoyable for people to understand and use.", href: "/portfolio/web#ui", link: "See examples →" },
-      { title: "Interaction Design", description: "Add purposeful interactions that make digital experiences feel engaging and intuitive.", href: "/portfolio/web" },
+      { title: "Web Design", description: "Create websites that communicate your value clearly and make a strong first impression.", href: "/portfolio", link: "See examples →" },
+      { title: "UI/UX Design", description: "Make digital products easier and more enjoyable for people to understand and use.", href: "/portfolio", link: "See examples →" },
+      { title: "Interaction Design", description: "Add purposeful interactions that make digital experiences feel engaging and intuitive.", href: "/portfolio" },
       { title: "Design Systems", description: "Build scalable visual systems that keep digital products consistent as they grow.", href: "/portfolio" },
       { title: "Creative Development", description: "Turn creative concepts into functional digital experiences that actually work.", href: "/portfolio" },
       { title: "Interactive Experiences", description: "Create memorable digital experiences that encourage people to explore and engage.", href: "/portfolio" },
@@ -43,10 +43,10 @@ const whatIDoServices = [
     title: "Digital Strategy",
     intro: "Your brand looking good is not enough, you have to get it to the right audience and make it easier for them to find you",
     items: [
-      { title: "Digital Presence Strategy", description: "Build a clearer digital presence so your business knows what to communicate and where.", href: "/portfolio/digital", link: "See examples →" },
-      { title: "Brand & Digital Positioning", description: "Clarify how your brand should be perceived and differentiated in the digital space.", href: "/portfolio/digital" },
+      { title: "Digital Presence Strategy", description: "Build a clearer digital presence so your business knows what to communicate and where.", href: "/portfolio", link: "See examples →" },
+      { title: "Brand & Digital Positioning", description: "Clarify how your brand should be perceived and differentiated in the digital space.", href: "/portfolio" },
       { title: "Content Strategy", description: "Create a clearer content direction that keeps your audience interested and your communication purposeful.", href: "#work" },
-      { title: "SEO", description: "Improve how your digital presence is discovered by people actively searching for what you offer.", href: "/portfolio/digital" },
+      { title: "SEO", description: "Improve how your digital presence is discovered by people actively searching for what you offer.", href: "/portfolio" },
       { title: "User Experience Strategy", description: "Identify how people interact with your digital experience and remove unnecessary friction.", href: "/portfolio" },
       { title: "Digital Product Strategy", description: "Connect business goals and user needs before investing time into building a digital product.", href: "/portfolio" },
       { title: "Creative Direction", description: "Keep different creative outputs aligned around one clear idea, message and visual direction.", href: "/portfolio" },
@@ -57,11 +57,8 @@ const whatIDoServices = [
 
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [scrollY, setScrollY] = useState(0);
   const [selectedServices, setSelectedServices] = useState(["brand"]);
   const [expandedServiceItems, setExpandedServiceItems] = useState([]);
-  const [introVisible, setIntroVisible] = useState(false);
   const [workVisible, setWorkVisible] = useState(false);
   const [activeProject, setActiveProject] = useState(0);
   const [activeAboutLens, setActiveAboutLens] = useState("anatomy");
@@ -90,7 +87,7 @@ export default function Home() {
       "Letterhead, business card and envelope cover for OmoGiwa.",
     category: "Graphic Design",
     
-    href: "portfolio/brand-design",
+    href: "/portfolio/brand-design",
   },
 ];
 const [email, setEmail] = useState("");

@@ -2,7 +2,7 @@ import "./about.css";
 export const metadata = {
   title: "About — Omogbolahan Giwa",
   description:
-    "Learn more about Omogbolahan Giwa — a multidisciplinary designer, software engineer, scientist, and creative exploring the intersection of art, design, technology, and human potential.",
+    "Learn more about Omogbolahan Giwa — a multidisciplinary designer, software engineer, and creative exploring the intersection of art, design, technology, and human potential.",
   keywords: [
     "Omogbolahan Giwa",
     "Omogbolahan",

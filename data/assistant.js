@@ -53,7 +53,7 @@ export const omogiwaKnowledge = {
 
   background: {
     humanAnatomy:
-      "I have a Bachelor's degree in Human Anatomy. My anatomy background contributes to my curiosity about structure, systems, observation, and how things work.",
+      "My academic background is in Human Anatomy at Gregory University Uturu. It contributes to my curiosity about structure, systems, observation, and how things work.",
     softwareEngineering:
       "I developed my software engineering skills through self-directed learning and practical projects, including building my own web experiences.",
     multidisciplinary:
