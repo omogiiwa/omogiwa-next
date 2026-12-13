@@ -76,7 +76,7 @@ export default function Home() {
     
   },
   {
-    title: "Busiess card for Mings",
+    title: "Business card for Mings",
     image: "/mings-show.png",
     description:
       "Clean business card for Mings",
@@ -88,7 +88,7 @@ export default function Home() {
     image: "/stationery mock-up .png",
     description:
       "Letterhead, business card and envelope cover for OmoGiwa.",
-    category: "Graphics Design",
+    category: "Graphic Design",
     
     href: "portfolio/brand-design",
   },
@@ -104,6 +104,7 @@ const handleNewsletterSubmit = async (e) => {
   setIsSubmitting(true);
   setNewsletterStatus("");
 
+  try {
   const { error } = await supabase
     .from("subscribers")
     .insert([{ email: email.trim().toLowerCase() }]);
@@ -123,7 +124,12 @@ const handleNewsletterSubmit = async (e) => {
     setEmail("");
   }
 
-  setIsSubmitting(false);
+  } catch (error) {
+    console.error("Newsletter signup failed:", error);
+    setNewsletterStatus("Something went wrong. Please try again.");
+  } finally {
+    setIsSubmitting(false);
+  }
 };
 const changeProject = (direction) => {
   setActiveProject((current) => {

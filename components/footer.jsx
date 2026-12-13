@@ -36,6 +36,8 @@ export default function Footer() {
             <a href="/tools">Tools</a>
             <a href="/blogs">Blogs</a>
             <a href="/contact">Contact</a>
+            <a href="/hire">Hire me</a>
+            <a href="/privacy">Privacy</a>
           </nav>
         </div>
 
