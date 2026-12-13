@@ -100,10 +100,6 @@ export default function AIPage() {
             <span>Ask about the work</span>
           </div>
 
-          <div className="ai-live">
-            <span />
-            Online
-          </div>
         </header>
 
         <div className="ai-messages" ref={messagesRef}>
