@@ -320,7 +320,7 @@ const previousStep = () => {
 
           <div className="hire-success-actions">
             <Link href="/">Back to OmoGiwa.</Link>
-            <Link href="/work">View My Work</Link>
+            <Link href="/portfolio">View My Work</Link>
           </div>
         </section>
       </main>

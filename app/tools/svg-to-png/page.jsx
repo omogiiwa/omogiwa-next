@@ -111,7 +111,10 @@ export default function SvgToPngPage() {
     });
 
     // Remove active content and event handlers from all imported SVG nodes.
-    parsed.querySelectorAll("script, foreignObject, iframe, object, embed, audio, video, animate, animateTransform, animateMotion, set").forEach((element) => element.remove());
+    parsed.querySelectorAll("script, foreignObject, iframe, object, embed, audio, video, animate, animateTransform, animateMotion, set, link").forEach((element) => element.remove());
+    parsed.querySelectorAll("style").forEach((element) => {
+      if (/@import|url\\s*\\(\\s*['"]?\\s*(?:https?:|\\/\\/|data:|javascript:)/i.test(element.textContent || "")) element.remove();
+    });
     [svg, ...Array.from(svg.querySelectorAll("*"))].forEach((element) => {
       Array.from(element.attributes).forEach((attribute) => {
         const name = attribute.name.toLowerCase();
@@ -122,7 +125,7 @@ export default function SvgToPngPage() {
           const embeddedImage = /^data:image\/(png|jpeg|gif|webp);base64,/i.test(value);
           if (!internalReference && !embeddedImage) element.removeAttribute(attribute.name);
         }
-        if (name === "style" && /@import|expression\s*\(|javascript\s*:|url\s*\(\s*['"]?\s*(https?:|\/\/|data:text|javascript:)/i.test(value)) element.removeAttribute(attribute.name);
+        if (name === "style" && /@import|expression\s*\(|javascript\s*:|url\s*\(\s*['"]?\s*(https?:|\/\/|data:|javascript:)/i.test(value)) element.removeAttribute(attribute.name);
       });
     });
 
