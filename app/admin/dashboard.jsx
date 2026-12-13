@@ -411,6 +411,17 @@ export default function AdminDashboard({
                       ) : key.toLowerCase().includes("phone") &&
                         typeof value === "string" ? (
                         <a href={`tel:${value}`}>{value}</a>
+                      ) : key.toLowerCase() === "uploaded_files" && Array.isArray(value) ? (
+                        <div className="hire-attachment-list">
+                          {value.length ? value.map((file) => file?.path ? (
+                            <p key={file.path}>
+                              <a href={`/api/admin/hire-file?path=${encodeURIComponent(file.path)}`} target="_blank" rel="noreferrer">
+                                {file.name || "Download attachment"}
+                              </a>
+                              {Number.isFinite(file.size) ? ` · ${(file.size / 1024 / 1024).toFixed(1)} MB` : ""}
+                            </p>
+                          ) : null) : <span>No attachments</span>}
+                        </div>
                       ) : (
                         <pre>{formatValue(value)}</pre>
                       )}
