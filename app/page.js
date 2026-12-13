@@ -33,7 +33,7 @@ const whatIDoServices = [
       { title: "Design Systems", description: "Build scalable visual systems that keep digital products consistent as they grow.", href: "/portfolio" },
       { title: "Creative Development", description: "Turn creative concepts into functional digital experiences that actually work.", href: "/portfolio" },
       { title: "Interactive Experiences", description: "Create memorable digital experiences that encourage people to explore and engage.", href: "/portfolio" },
-      { title: "Landing Pages", description: "Design focused pages that communicate an offer quickly and guide visitors toward action.", href: "/portfolio/web#landing" },
+      { title: "Landing Pages", description: "Design focused pages that communicate an offer quickly and guide visitors toward action.", href: "/portfolio" },
       { title: "Digital Products & Tools", description: "Design useful digital tools that solve problems and create practical value for users.", href: "/portfolio", link: "See examples →" }
     ]
   },
@@ -136,26 +136,6 @@ const changeProject = (direction) => {
     );
   });
 };
-  useEffect(() => {
-    const handleScroll = () => {
-  const y = window.scrollY;
-
-  setScrollY(y);
-
-  const intro = document.querySelector(".intro-section");
-
-  if (intro) {
-    const rect = intro.getBoundingClientRect();
-    setIntroVisible(rect.top < window.innerHeight * 0.8);
-  }
-};
-
-    window.addEventListener("scroll", handleScroll, { passive: true });
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
   useEffect(() => {
   const work = document.querySelector(".work-section");
 
