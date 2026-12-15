@@ -9,12 +9,14 @@ export default function LayoutShell({ children }) {
   const pathname = usePathname();
   const isSecondExpression = pathname.startsWith("/second-expression");
   const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
+  const isReceipt = pathname === "/receipt" || pathname.startsWith("/receipt/");
+  const showSiteChrome = !isSecondExpression && !isAdmin && !isReceipt;
 
   return (
     <>
-      {!isSecondExpression && !isAdmin && <Navbar />}
+      {showSiteChrome && <Navbar />}
       {children}
-      {!isSecondExpression && !isAdmin && <Footer />}
+      {showSiteChrome && <Footer />}
     </>
   );
 }
