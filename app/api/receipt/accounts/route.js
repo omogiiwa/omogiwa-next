@@ -24,7 +24,7 @@ export async function POST(request) {
   if (!actor) return NextResponse.json({ error: "Forbidden" }, { status: 403 });
   try {
     const body = await request.json();
-    const username = String(body.username || "").trim();
+    const username = String(body.username || "").trim().toLowerCase();
     const password = String(body.password || "");
     if (!/^[a-zA-Z0-9._-]{3,32}$/.test(username) || password.length < 12) {
       return NextResponse.json({ error: "Use a 3–32 character username and a password of at least 12 characters." }, { status: 400 });
