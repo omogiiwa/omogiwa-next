@@ -6,12 +6,12 @@ export async function POST(request) {
   try {
     const { username, password } = await request.json();
     const clean = String(username || "").trim();
-    if (!/^[a-zA-Z0-9._-]{3,32}$/.test(clean) || typeof password !== "string" || password.length < 8) {
+    if (!/^[a-zA-Z0-9._-]{3,32}$/.test(clean) || typeof password !== "string" || password.length < 12) {
       return NextResponse.json({ error: "Invalid username or password." }, { status: 400 });
     }
     const admin = createAdminClient();
     const { data: account } = await admin.from("receipt_accounts")
-      .select("user_id,status,username").ilike("username", clean).maybeSingle();
+      .select("user_id,status,username").eq("username", clean).maybeSingle();
     if (!account || account.status !== "active") {
       return NextResponse.json({ error: "Invalid username or password." }, { status: 401 });
     }
