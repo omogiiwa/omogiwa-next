@@ -5,7 +5,7 @@ import { createAdminClient } from "../../../../lib/supabase/admin";
 export async function POST(request) {
   try {
     const { username, password } = await request.json();
-    const clean = String(username || "").trim();
+    const clean = String(username || "").trim().toLowerCase();
     if (!/^[a-zA-Z0-9._-]{3,32}$/.test(clean) || typeof password !== "string" || password.length < 12) {
       return NextResponse.json({ error: "Invalid username or password." }, { status: 400 });
     }
