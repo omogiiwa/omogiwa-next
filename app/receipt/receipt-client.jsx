@@ -9,7 +9,7 @@ export default function ReceiptClient({ username }) {
   const [form, setForm] = useState({ amount: "", recipient: "", bank: "", sender: "" });
   const [preview, setPreview] = useState(false);
   const [busy, setBusy] = useState(false);
-  const lastActivityRef = useRef(Date.now());
+  const lastActivityRef = useRef(0);
   const lastTouchRef = useRef(0);
   const timerRef = useRef(null);
   const loggingOutRef = useRef(false);
@@ -25,6 +25,7 @@ export default function ReceiptClient({ username }) {
   }
 
   useEffect(() => {
+    lastActivityRef.current = Date.now();
     const scheduleExpiry = () => {
       clearTimeout(timerRef.current);
       const remaining = INACTIVITY_LIMIT - (Date.now() - lastActivityRef.current);
