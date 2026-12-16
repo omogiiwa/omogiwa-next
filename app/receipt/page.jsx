@@ -5,16 +5,14 @@ import ReceiptClient from "./receipt-client";
 
 export const metadata = { title: "Receipt Studio", robots: { index: false, follow: false } };
 
-const INACTIVITY_LIMIT = 30 * 60 * 1000;
-
 export default async function ReceiptPage() {
   const cookieStore = await cookies();
-  const lastActivity = Number(cookieStore.get("receipt_last_activity")?.value || 0);
+  const lastActivity = cookieStore.get("receipt_last_activity")?.value;
   const supabase = await createClient();
   const { data: { user } } = await supabase.auth.getUser();
 
   if (!user) return <ReceiptLogin />;
-  if (!lastActivity || !Number.isFinite(lastActivity) || Date.now() - lastActivity >= INACTIVITY_LIMIT) {
+  if (!lastActivity) {
     await supabase.auth.signOut();
     return <ReceiptLogin />;
   }
