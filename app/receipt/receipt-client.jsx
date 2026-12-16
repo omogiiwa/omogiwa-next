@@ -20,7 +20,6 @@ export default function ReceiptClient({ username }) {
     setBusy(true);
     try { await fetch("/api/receipt/logout", { method: "POST", cache: "no-store" }); }
     finally {
-      if (expired) sessionStorage.setItem("receipt_session_expired", "1");
       window.location.replace("/receipt");
     }
   }
@@ -59,13 +58,6 @@ export default function ReceiptClient({ username }) {
       events.forEach(event => window.removeEventListener(event, recordActivity));
       document.removeEventListener("visibilitychange", recordActivity);
     };
-  }, []);
-
-  useEffect(() => {
-    if (sessionStorage.getItem("receipt_session_expired") === "1") {
-      sessionStorage.removeItem("receipt_session_expired");
-      window.dispatchEvent(new CustomEvent("receipt-session-expired"));
-    }
   }, []);
 
   function update(key, value) { setForm(current => ({ ...current, [key]: value })); }
