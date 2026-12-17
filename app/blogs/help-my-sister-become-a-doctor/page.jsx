@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import "./fundraising-article.css";
 import "./lola-gallery.css";
 import LolaPhotoGallery from "./LolaPhotoGallery";
@@ -46,6 +47,7 @@ export const metadata = {
 };
 
 export default function HelpMySisterArticle() {
+  notFound();
   return <main className="fundraising-page"><article className="fundraising-article">
     <Link className="fundraising-back" href="/blogs">← Back to articles</Link>
     <header className="fundraising-hero">
